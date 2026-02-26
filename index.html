@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step Ahead Academy | Coming Soon</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --accent: #00f2fe;
+            --accent-glow: rgba(0, 242, 254, 0.4);
+            --bg: #050505;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            background-color: var(--bg);
+            color: #fff;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* خلفية سينمائية ناعمة */
+        .bg-animate {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 50%, #11112b 0%, #050505 100%);
+            z-index: -1;
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(20px);
+            padding: 60px 40px;
+            border-radius: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+            max-width: 650px;
+            width: 90%;
+            animation: fadeIn 1.2s ease-out;
+        }
+
+        /* الاسم الكبير في الأعلى */
+        h1 {
+            font-size: clamp(2.2rem, 6vw, 3.8rem);
+            font-weight: 700;
+            margin-bottom: 20px;
+            background: linear-gradient(to bottom, #fff, #888);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -1px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            font-weight: 300;
+            color: #999;
+            line-height: 1.8;
+            margin-bottom: 50px;
+        }
+
+        /* تنسيق Magic Technology مع اللوجو بجانبها */
+        .brand-footer {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .made-by {
+            color: #555;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .magic-link {
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 15px; /* المسافة بين اللوجو والنص */
+            padding: 10px 25px;
+            border-radius: 20px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 1px solid rgba(0, 242, 254, 0.1);
+        }
+
+        .footer-logo {
+            width: 40px; /* حجم اللوجو الصغير بجانب التوقيع */
+            height: auto;
+            filter: drop-shadow(0 0 8px var(--accent-glow));
+            transition: 0.4s;
+        }
+
+        .stretching-text {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--accent);
+            letter-spacing: 2px;
+            animation: stretchPulse 4s infinite ease-in-out;
+        }
+
+        /* تأثير الحركة عند الهوفر */
+        .magic-link:hover {
+            background: rgba(0, 242, 254, 0.05);
+            border-color: var(--accent);
+            transform: translateY(-5px);
+        }
+
+        .magic-link:hover .stretching-text {
+            letter-spacing: 5px; /* تأثير التطاول */
+            text-shadow: 0 0 15px var(--accent);
+        }
+
+        .magic-link:hover .footer-logo {
+            transform: rotate(360deg) scale(1.2); /* دوران اللوجو عند الهوفر */
+        }
+
+        @keyframes stretchPulse {
+            0%, 100% { transform: scaleX(1); }
+            50% { transform: scaleX(1.08); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* إضاءة خلفية هادئة */
+        .orb {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: var(--accent);
+            filter: blur(200px);
+            opacity: 0.03;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-animate"></div>
+    <div class="orb"></div>
+
+    <div class="container">
+        <h1>Step Ahead Academy</h1>
+        
+        <p>نحن نبني مستقبلاً تعليمياً استثنائياً. <br> ترقبوا الإطلاق الكبير قريباً جداً.</p>
+        
+        <div class="brand-footer">
+            <span class="made-by">تصنيع</span>
+            
+            <a href="https://mtecherax.vercel.app/" class="magic-link" target="_blank">
+                <img src="apple-touch-icon no background.png" alt="Magic Logo" class="footer-logo">
+                <span class="stretching-text">MAGIC TECHNOLOGY</span>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
